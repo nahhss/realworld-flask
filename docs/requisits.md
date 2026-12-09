@@ -2,7 +2,7 @@
 # Requisits funcionals de Conduit https://realworld.app.is/
 
 Autor/a: Hannah Elisha Ramírez Matic
-Parella: Estela Quichua i Xinhui
+Parella: Estela Quichua i Xinhui Wang
 Data: 09/12/2026
 
 ## 1. Perfils d'usuari
